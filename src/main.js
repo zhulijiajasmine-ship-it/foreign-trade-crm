@@ -2,6 +2,7 @@ import { createClient } from '@supabase/supabase-js';
 import './style.css';
 
 const SUPABASE_URL = import.meta.env.VITE_SUPABASE_URL || '';
+console.log('Supabase URL:', SUPABASE_URL);
 const SUPABASE_ANON_KEY = import.meta.env.VITE_SUPABASE_ANON_KEY || '';
 const supabaseReady = Boolean(SUPABASE_URL && SUPABASE_ANON_KEY);
 const supabase = supabaseReady ? createClient(SUPABASE_URL, SUPABASE_ANON_KEY) : null;
